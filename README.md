@@ -6,7 +6,7 @@
 
 <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Juan-Vitor-Amorim&theme=github_dark"/>
 
-### Tecnologias que utilizo
+### Tecnologias que utilizo:
 
 <div style="dislplay: inline_block"><br/>
     <img align="center" alt="python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
